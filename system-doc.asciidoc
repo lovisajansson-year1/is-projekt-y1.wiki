@@ -1,0 +1,34 @@
+  IS-projekt (SYSA21)
+System Documentation for Programming Assignment
+
+  Klara Frank Erik Larsson Lovisa Jansson Marc Hulterström
+
+ Mjukvara
+Github/Github Desktop (Version 1.5.0)
+Oracle VirtualBox (Windows 2016, 64-bit)
+Eclipse (Version 2018-09, 4.9.0), Scene Builder, JavaFX
+Visual Paradigm (Version 14.1)
+macOS High Sierra (Version 10.13.6), macOS Mojave (Version 10.14.1)
+Hårdvara
+MacBook Pro (2016) 2,9 GHz Intel Core i5, 8 GB RAM Oracle VirtualBox VM, 3234 MB, 1 CPU
+MacBook Pro (2015) 2,7 GHz Intel Core i5, 8 GB RAM Oracle VirtualBox VM, 3000 MB, 1 CPU
+MacBook Pro (2012) 2,5 GHz Intel Core i5, 4 GB RAM Oracle VirtualBox VM, 2048 MB, 1 CPU
+MacBook Pro (2015) 2,7 GHz Intel Core i5, 8 GB RAM Oracle VirtualBox VM, 2048 MB, 1 CPU
+1
+
+ Programmets brister
+● Eftersom ID:t bygger på hur många det redan finns måste varje student läggas till innan en annan skapas för att de inte skall få samma ID.
+● Det går att lägga till samma resultat för samma exam och student flera gånger. Det är i och för sig rimligt, med tanke på omtentor. Dock går detta att göra även om studenten redan är godkänd, vilket skulle kunna begränsas.
+● Provresultat för en given student går inte att ändra eller uppdatera i efterhand - det går enbart att registrera ett nytt resultat.
+● Omgjorda prov räknas in i median, medelvärde och antalet godkända studenter.
+● Det går att skriva andra tecken än bokstäver som namn på student eller kurs.
+● Ur menyerna hämtas datan vi behöver (ID) genom att man tar hela strängen som
+visas och tar de första eller sista 6 tecknen som då skall motsvara id:t. Även om
+det funkar i detta fallet är det inte speciellt skalbar eller bra lösning.
+● Det går inte att skapa nya locations (klassrum)
+● Visade provresultat för given student visar samtliga resultat; inklusive omtentor.
+Dessa visas i kronologisk ordning. En förbättringsmöjlighet vore möjligheten att
+kunna sortera resultaten, exempelvis efter kurs.
+● Man måste välja en student för att kunna se medelvärde och median för
+provresultat. Det vore önskvärt med en funktion som ger användaren möjligheten att kunna välja en specifik kurs eller tentamen för att se medelvärde, median, och antalet studenter som blivit godkända.
+● Gränssnittet skulle kunna förbättras
